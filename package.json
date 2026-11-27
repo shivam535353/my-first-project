@@ -1,0 +1,8 @@
+{
+  "name": "my-first-project",
+  "version": "1.0.0",
+  "description": "GitHub Actions practical",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
